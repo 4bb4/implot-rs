@@ -1,6 +1,8 @@
 
 # implot-rs
 
+**NOTE: As you might have noticed, this is no longer maintained, the author has moved on to using egui instead. The archive is kept up so no CI pipelines or similar break downstream.**
+
 Rust bindings for [ImPlot](https://github.com/epezent/implot), built by running
 [bindgen](https://github.com/rust-lang/rust-bindgen) on [cimplot](https://github.com/cimgui/cimplot).
 
